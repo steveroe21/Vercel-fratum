@@ -12,7 +12,9 @@ The site is plain HTML, CSS and JavaScript at the top of this repository, with n
   index.html            the shop: hero, Drop #001, story, how drops work, sizing, FAQ, sign-up
   404.html              not-found page
   vercel.json           Vercel settings (static site, caching and security headers)
-  img/                  hero image and the Drop #001 tee photos
+  img/                  hero image and the Drop #001 tee photos (used where 3D isn't available)
+  3d/                   the 3D tee: mesh (tee.bin, tee.json) and the photos wrapped onto it
+  tee3d.js              the 3D viewer (WebGL 2, no libraries)
   fonts/                Archivo Expanded, Archivo, DM Mono (self-hosted)
   favicon.*, apple-touch-icon.png, og.jpg   icons and the link-preview image
 ```
