@@ -6,10 +6,9 @@ Current drop: **#001 — Dubai** (heavyweight tee in jet).
 
 ## What's here
 
-The site is plain HTML, CSS and JavaScript in `fratum/`, with no build step.
+The site is plain HTML, CSS and JavaScript at the top of this repository, with no build step.
 
 ```
-fratum/
   index.html            the shop: hero, Drop #001, story, how drops work, sizing, FAQ, sign-up
   404.html              not-found page
   vercel.json           Vercel settings (static site, caching and security headers)
@@ -22,14 +21,13 @@ fratum/
 
 Vercel deploys from this repository:
 
-- **Root Directory:** `fratum`
-- **Framework Preset:** Other (set in `fratum/vercel.json`)
+- **Root Directory:** the repository root
+- **Framework Preset:** Other (set in `vercel.json`)
 - Every push to `main` goes to production; other branches get preview links.
 
 ## Run it locally
 
 ```bash
-cd fratum
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
