@@ -21,7 +21,9 @@ function db() {
     emirate text not null,
     instagram text check (instagram ~ '^[A-Za-z0-9._]{1,30}$'),
     created_at timestamptz not null default now()
-  )`;
+  )`.catch(e => {                       // two first-ever requests can race to create the table;
+    if (e.code !== '23505' && e.code !== '42P07') throw e;   // the loser can carry on
+  });
   return ready;
 }
 const left = async () => Math.max(0, LIMIT - (await sql`select count(*)::int as n from secret_finders`)[0].n);

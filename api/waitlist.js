@@ -13,7 +13,9 @@ function db() {
     drop_no text not null default '001',
     created_at timestamptz not null default now(),
     unique (email, drop_no)
-  )`;
+  )`.catch(e => {                       // two first-ever requests can race to create the table;
+    if (e.code !== '23505' && e.code !== '42P07') throw e;   // the loser can carry on
+  });
   return ready;
 }
 
