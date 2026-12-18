@@ -74,10 +74,11 @@
   }
 
   async function setup() {
-    const get = (n, how) => fetch(BASE + n).then(r => { if (!r.ok) throw new Error(n + ' ' + r.status); return r[how](); });
+    const V = '?v=3';                                    // bump when the model or its photos change
+    const get = (n, how) => fetch(BASE + n + V).then(r => { if (!r.ok) throw new Error(n + ' ' + r.status); return r[how](); });
     const [mesh, ...imgs] = await Promise.all([
       get('tee.json', 'json'),
-      ...['front', 'back', 'left', 'right'].map(n => loadImage(BASE + 'tee-' + n + '.webp')),
+      ...['front', 'back', 'left', 'right'].map(n => loadImage(BASE + 'tee-' + n + '.webp' + V)),
     ]);
     const bytes = b64 => { const s = atob(b64), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return u.buffer; };
     const q = new Int16Array(bytes(mesh.pos)), pos = new Float32Array(q.length);
