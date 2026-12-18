@@ -9,7 +9,10 @@ Current drop: **#001 — Dubai** (heavyweight tee in jet).
 The site is plain HTML, CSS and JavaScript at the top of this repository, with no build step.
 
 ```
-  index.html            the shop: hero, Drop #001, story, how drops work, sizing, FAQ, sign-up
+  index.html            home: the glitch hero and the Drop #001 waitlist
+  shop.html             the full shop, kept for launch (not indexed by search engines)
+  api/waitlist.js       saves waitlist sign-ups in the Neon Postgres database (DATABASE_URL)
+  OLDINDEX            the shop: hero, Drop #001, story, how drops work, sizing, FAQ, sign-up
   404.html              not-found page
   vercel.json           Vercel settings (static site, caching and security headers)
   img/                  hero image and the Drop #001 tee photos (used where 3D isn't available)
@@ -33,6 +36,10 @@ Vercel deploys from this repository:
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
+
+## Waitlist
+
+Sign-ups go into the `waitlist` table (email, size, drop_no, created_at) of the `fratum-waitlist` Neon database, connected to this Vercel project. See them in Vercel: Storage → fratum-waitlist → Open in Neon (Tables), and export to CSV from there.
 
 ## Not connected yet
 

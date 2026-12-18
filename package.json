@@ -1,0 +1,8 @@
+{
+  "name": "fratum",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}
