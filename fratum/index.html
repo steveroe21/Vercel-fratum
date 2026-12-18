@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRATUM — Streetwear in numbered drops</title>
+<meta name="description" content="FRATUM is streetwear in numbered drops. 30 pieces. Every piece numbered. Never restocked. Drop #001 — Dubai.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FRATUM">
+<meta property="og:title" content="FRATUM — Drop #001, Dubai">
+<meta property="og:description" content="Streetwear in numbered drops. 30 pieces. Every piece numbered. Never restocked.">
+<meta property="og:image" content="/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Archivo Expanded";src:url(fonts/ArchivoExpanded-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Archivo";src:url(fonts/Archivo-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/DMMono-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Mono";src:url(fonts/DMMono-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{color-scheme:light dark;--jet:#0b0b0b;--bone:#f2efe9;--bg:light-dark(#f2efe9,#0b0b0b);--raised:light-dark(#faf8f4,#161615);--sunken:light-dark(#e7e3db,#1f1e1c);--ink:light-dark(#0b0b0b,#f2efe9);--muted:light-dark(#5b5852,#a8a49d);--subtle:light-dark(#8e8a83,#6e6b66);--line:light-dark(#d3cec4,#2c2b29);--inv:light-dark(#0b0b0b,#f2efe9);--inv-ink:light-dark(#f2efe9,#0b0b0b);--signal:light-dark(#c8321a,#ff5a3c);--display:"Archivo Expanded","Archivo",system-ui,sans-serif;--sans:"Archivo",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace;--gut:max(5vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.06em;line-height:1.05;margin:0}
+a{color:inherit}img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut)}
+.band{padding-block:clamp(56px,9vw,120px)}
+.label{font:500 13px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;padding:0 28px;border:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:600 13px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn .meta{font:400 14px var(--mono);letter-spacing:.02em}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--signal)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.note{font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:20;color:var(--bone);transition:background-color .2s,color .2s}
+.bar{margin:0;padding:8px var(--gut);background:var(--inv);color:var(--inv-ink);text-align:center}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;padding:0 var(--gut);border-bottom:1px solid transparent}
+.nav .link{justify-self:start;min-height:44px;padding:0;border:0;background:none;color:inherit;font:600 12px var(--display);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.nav .link:last-child{justify-self:end}
+.brand{display:block;color:inherit}
+.logo-sm{display:block;height:15px;width:auto}
+.top.solid{background:var(--bg);color:var(--ink)}
+@media (max-width:480px){.bar .wide{display:none}}
+.top.solid .nav{border-bottom-color:var(--line)}
+</style>
+<header class="top" id="top">
+<p class="bar label">Drop #001 · Dubai · Live now<span class="wide"> · 30 pieces</span></p>
+<nav class="nav" aria-label="Main">
+<button class="link" type="button" id="menu-open" aria-haspopup="dialog">Menu</button>
+<a class="brand" href="#hero" aria-label="FRATUM, back to top"><svg class="logo-sm" viewBox="9.700 -68.700 640.960 69.900" role="img" aria-label="FRATUM"><path d="M9.7 0V-68.7H75.1V-56H24.9V-39.4H70.3V-26.7H24.9V0ZM102.6 0V-68.7H157Q164.3 -68.7 168.95 -65.75Q173.6 -62.8 175.9 -57.95Q178.2 -53.1 178.2 -47.2Q178.2 -41.1 175.05 -35.75Q171.9 -30.4 165.3 -27.4L179.9 0H162.8L150.2 -24.5H117.8V0ZM117.8 -37.1H152.8Q157.5 -37.1 160.05 -39.85Q162.6 -42.6 162.6 -46.9Q162.6 -49.8 161.5 -51.85Q160.4 -53.9 158.2 -54.95Q156 -56 152.8 -56H117.8ZM201.3 0 235.7 -68.7H252.9L287.3 0H270.6L264.1 -13.3H223.4L216.9 0ZM229.4 -25.6H258.1L250.1 -42.4Q249.6 -43.5 248.65 -45.65Q247.7 -47.8 246.75 -50.05Q245.8 -52.3 245.05 -53.95Q244.3 -55.6 244.2 -55.7H243.4Q242.5 -53.7 241.35 -51.1Q240.2 -48.5 239.15 -46.1Q238.1 -43.7 237.4 -42.3ZM323.3 0V-55.3H292.8V-68.7H369V-55.3H338.5V0ZM432.8 1.2Q419.9 1.2 411.45 -2.8Q403 -6.8 398.85 -14.15Q394.7 -21.5 394.7 -31.5V-68.7H409.9V-32.2Q409.9 -22.3 415.85 -16.9Q421.8 -11.5 432.8 -11.5Q443.8 -11.5 449.75 -16.9Q455.7 -22.3 455.7 -32.2V-68.7H470.9V-31.5Q470.9 -21.5 466.75 -14.15Q462.6 -6.8 454.2 -2.8Q445.8 1.2 432.8 1.2ZM503.7 0V-68.7H527.3L543 -33.4Q543.7 -31.8 544.85 -28.95Q546 -26.1 547.25 -22.95Q548.5 -19.8 549.5 -17.2H550.2Q551.1 -19.5 552.3 -22.5Q553.5 -25.5 554.7 -28.4Q555.9 -31.3 556.7 -33.2L572.4 -68.7H595.5V0H580.3V-42Q580.3 -43.7 580.35 -45.8Q580.4 -47.9 580.5 -49.95Q580.6 -52 580.7 -53.5H579.9Q579.4 -52 578.6 -49.9Q577.8 -47.8 577 -45.7Q576.2 -43.6 575.5 -42L556.8 0H542L523.2 -42Q522.3 -44 521.45 -46.15Q520.6 -48.3 519.95 -50.25Q519.3 -52.2 518.8 -53.5H518Q518.1 -52.3 518.15 -50.35Q518.2 -48.4 518.25 -46.25Q518.3 -44.1 518.3 -42V0Z" fill="currentColor"/><g transform="translate(609.500,-68.600) scale(0.080391)"><defs><mask id="mk-sm" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="256" cy="256" r="221" fill="none" stroke="#000" stroke-width="8"/><path fill="#000" transform="translate(131.31,363)" d="M28.66 0V-214H235.18V-171.64H82.55V-123.35H219.61V-80.68H82.55V0Z"/></mask></defs><circle cx="256" cy="256" r="248" fill="currentColor" mask="url(#mk-sm)"/></g></svg></a>
+<button class="link" type="button" id="bag-open" aria-haspopup="dialog">Bag (<span id="bag-count">0</span>)</button>
+</nav>
+</header>
+
+<main>
+<style>
+.hero{position:relative;min-height:max(660px,100svh);display:grid;align-items:end;overflow:hidden;background:var(--jet);color:var(--bone)}
+.px{position:relative;margin:0}
+.px img,.px canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.px canvas{opacity:0;pointer-events:none}
+.px.glitch canvas{opacity:1}.px.glitch img{visibility:hidden}
+.hero .px{position:absolute;inset:0}
+.hero .px img{object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,11,11,.88) 0%,rgba(11,11,11,.35) 45%,rgba(11,11,11,.1) 70%,rgba(11,11,11,.45) 100%);pointer-events:none}
+.hero-copy{position:relative;z-index:1;width:100%;max-width:1440px;margin:0 auto;padding:0 var(--gut) clamp(40px,8vh,88px);display:grid;gap:clamp(16px,2.5vw,28px);justify-items:start}
+.live{display:flex;align-items:center;gap:10px;margin:0}
+.logo-big{display:block;width:min(100%,1180px);height:auto}
+.logo-big.small{display:none}
+@media (max-width:640px){.logo-big.full{display:none}.logo-big.small{display:block}}
+.hero-line{margin:0;max-width:34ch;font-size:clamp(17px,1.6vw,20px)}
+.btn-light{background:var(--bone);color:var(--jet);border-color:var(--bone)}
+.btn-light:hover{background:transparent;color:var(--bone)}
+.credit{position:absolute;right:var(--gut);bottom:14px;z-index:1;margin:0;font-size:12px;color:#a8a49d}
+</style>
+<section class="hero" id="hero" aria-label="Drop #001, Dubai">
+<figure class="px" data-fit="cover" data-py="0.4">
+<img src="img/hero.jpg" alt="Four young men in black FRATUM tees standing together on a concrete rooftop" fetchpriority="high">
+<canvas aria-hidden="true"></canvas>
+</figure>
+<div class="hero-copy shake">
+<p class="live label"><i class="dot" aria-hidden="true"></i>Drop #001 — Dubai is live</p>
+<h1 class="vh">FRATUM</h1>
+<svg class="logo-big full" viewBox="9.700 -68.700 640.960 69.900" role="img" aria-label="FRATUM"><path d="M9.7 0V-68.7H75.1V-56H24.9V-39.4H70.3V-26.7H24.9V0ZM102.6 0V-68.7H157Q164.3 -68.7 168.95 -65.75Q173.6 -62.8 175.9 -57.95Q178.2 -53.1 178.2 -47.2Q178.2 -41.1 175.05 -35.75Q171.9 -30.4 165.3 -27.4L179.9 0H162.8L150.2 -24.5H117.8V0ZM117.8 -37.1H152.8Q157.5 -37.1 160.05 -39.85Q162.6 -42.6 162.6 -46.9Q162.6 -49.8 161.5 -51.85Q160.4 -53.9 158.2 -54.95Q156 -56 152.8 -56H117.8ZM201.3 0 235.7 -68.7H252.9L287.3 0H270.6L264.1 -13.3H223.4L216.9 0ZM229.4 -25.6H258.1L250.1 -42.4Q249.6 -43.5 248.65 -45.65Q247.7 -47.8 246.75 -50.05Q245.8 -52.3 245.05 -53.95Q244.3 -55.6 244.2 -55.7H243.4Q242.5 -53.7 241.35 -51.1Q240.2 -48.5 239.15 -46.1Q238.1 -43.7 237.4 -42.3ZM323.3 0V-55.3H292.8V-68.7H369V-55.3H338.5V0ZM432.8 1.2Q419.9 1.2 411.45 -2.8Q403 -6.8 398.85 -14.15Q394.7 -21.5 394.7 -31.5V-68.7H409.9V-32.2Q409.9 -22.3 415.85 -16.9Q421.8 -11.5 432.8 -11.5Q443.8 -11.5 449.75 -16.9Q455.7 -22.3 455.7 -32.2V-68.7H470.9V-31.5Q470.9 -21.5 466.75 -14.15Q462.6 -6.8 454.2 -2.8Q445.8 1.2 432.8 1.2ZM503.7 0V-68.7H527.3L543 -33.4Q543.7 -31.8 544.85 -28.95Q546 -26.1 547.25 -22.95Q548.5 -19.8 549.5 -17.2H550.2Q551.1 -19.5 552.3 -22.5Q553.5 -25.5 554.7 -28.4Q555.9 -31.3 556.7 -33.2L572.4 -68.7H595.5V0H580.3V-42Q580.3 -43.7 580.35 -45.8Q580.4 -47.9 580.5 -49.95Q580.6 -52 580.7 -53.5H579.9Q579.4 -52 578.6 -49.9Q577.8 -47.8 577 -45.7Q576.2 -43.6 575.5 -42L556.8 0H542L523.2 -42Q522.3 -44 521.45 -46.15Q520.6 -48.3 519.95 -50.25Q519.3 -52.2 518.8 -53.5H518Q518.1 -52.3 518.15 -50.35Q518.2 -48.4 518.25 -46.25Q518.3 -44.1 518.3 -42V0Z" fill="currentColor"/><g transform="translate(609.500,-68.600) scale(0.080391)"><g fill="none" stroke="currentColor"><circle cx="256" cy="256" r="240" stroke-width="16"/><circle cx="256" cy="256" r="140" stroke-width="4"/></g><g fill="currentColor"><circle cx="256" cy="35" r="5"/><circle cx="279.1" cy="36.21" r="5"/><circle cx="301.95" cy="39.83" r="5"/><circle cx="324.29" cy="45.82" r="5"/><circle cx="345.89" cy="54.11" r="5"/><circle cx="366.5" cy="64.61" r="5"/><circle cx="385.9" cy="77.21" r="5"/><circle cx="403.88" cy="91.76" r="5"/><circle cx="420.24" cy="108.12" r="5"/><circle cx="434.79" cy="126.1" r="5"/><circle cx="447.39" cy="145.5" r="5"/><circle cx="457.89" cy="166.11" r="5"/><circle cx="466.18" cy="187.71" r="5"/><circle cx="472.17" cy="210.05" r="5"/><circle cx="475.79" cy="232.9" r="5"/><circle cx="477" cy="256" r="5"/><circle cx="475.79" cy="279.1" r="5"/><circle cx="472.17" cy="301.95" r="5"/><circle cx="466.18" cy="324.29" r="5"/><circle cx="457.89" cy="345.89" r="5"/><circle cx="447.39" cy="366.5" r="5"/><circle cx="434.79" cy="385.9" r="5"/><circle cx="420.24" cy="403.88" r="5"/><circle cx="403.88" cy="420.24" r="5"/><circle cx="385.9" cy="434.79" r="5"/><circle cx="366.5" cy="447.39" r="5"/><circle cx="345.89" cy="457.89" r="5"/><circle cx="324.29" cy="466.18" r="5"/><circle cx="301.95" cy="472.17" r="5"/><circle cx="279.1" cy="475.79" r="5"/><circle cx="256" cy="477" r="5"/><circle cx="232.9" cy="475.79" r="5"/><circle cx="210.05" cy="472.17" r="5"/><circle cx="187.71" cy="466.18" r="5"/><circle cx="166.11" cy="457.89" r="5"/><circle cx="145.5" cy="447.39" r="5"/><circle cx="126.1" cy="434.79" r="5"/><circle cx="108.12" cy="420.24" r="5"/><circle cx="91.76" cy="403.88" r="5"/><circle cx="77.21" cy="385.9" r="5"/><circle cx="64.61" cy="366.5" r="5"/><circle cx="54.11" cy="345.89" r="5"/><circle cx="45.82" cy="324.29" r="5"/><circle cx="39.83" cy="301.95" r="5"/><circle cx="36.21" cy="279.1" r="5"/><circle cx="35" cy="256" r="5"/><circle cx="36.21" cy="232.9" r="5"/><circle cx="39.83" cy="210.05" r="5"/><circle cx="45.82" cy="187.71" r="5"/><circle cx="54.11" cy="166.11" r="5"/><circle cx="64.61" cy="145.5" r="5"/><circle cx="77.21" cy="126.1" r="5"/><circle cx="91.76" cy="108.12" r="5"/><circle cx="108.12" cy="91.76" r="5"/><circle cx="126.1" cy="77.21" r="5"/><circle cx="145.5" cy="64.61" r="5"/><circle cx="166.11" cy="54.11" r="5"/><circle cx="187.71" cy="45.82" r="5"/><circle cx="210.05" cy="39.83" r="5"/><circle cx="232.9" cy="36.21" r="5"/><path transform="rotate(-58.37 256 256) translate(256 103)" d="M-24.79 0V-52.08H24.79V-42.45H-13.27V-29.87H21.15V-20.24H-13.27V0Z"/><path transform="rotate(-18.81 256 256) translate(256 103)" d="M-29.3 0V-52.08H11.94Q17.47 -52.08 21 -49.84Q24.52 -47.6 26.27 -43.93Q28.01 -40.25 28.01 -35.78Q28.01 -31.15 25.62 -27.1Q23.23 -23.04 18.23 -20.77L29.3 0H16.34L6.78 -18.57H-17.78V0ZM-17.78 -28.12H8.76Q12.32 -28.12 14.25 -30.21Q16.18 -32.29 16.18 -35.55Q16.18 -37.75 15.35 -39.3Q14.52 -40.86 12.85 -41.65Q11.18 -42.45 8.76 -42.45H-17.78Z"/><path transform="rotate(16.88 256 256) translate(256 103)" d="M-5.76 0V-41.92H-28.88V-52.08H28.88V-41.92H5.76V0Z"/><path transform="rotate(54.62 256 256) translate(256 103)" d="M-34.79 0V-52.08H-16.9L-5 -25.32Q-4.47 -24.1 -3.6 -21.94Q-2.73 -19.78 -1.78 -17.4Q-0.83 -15.01 -0.08 -13.04H0.45Q1.14 -14.78 2.05 -17.06Q2.96 -19.33 3.87 -21.53Q4.78 -23.73 5.38 -25.17L17.28 -52.08H34.79V0H23.27V-31.84Q23.27 -33.13 23.31 -34.72Q23.35 -36.31 23.42 -37.86Q23.5 -39.42 23.57 -40.55H22.97Q22.59 -39.42 21.98 -37.83Q21.38 -36.23 20.77 -34.64Q20.16 -33.05 19.63 -31.84L5.46 0H-5.76L-20.01 -31.84Q-20.69 -33.35 -21.34 -34.98Q-21.98 -36.61 -22.48 -38.09Q-22.97 -39.57 -23.35 -40.55H-23.95Q-23.88 -39.64 -23.84 -38.17Q-23.8 -36.69 -23.76 -35.06Q-23.73 -33.43 -23.73 -31.84V0Z"/><path transform="rotate(121.63 256 256) translate(256 103)" d="M-24.79 0V-52.08H24.79V-42.45H-13.27V-29.87H21.15V-20.24H-13.27V0Z"/><path transform="rotate(161.19 256 256) translate(256 103)" d="M-29.3 0V-52.08H11.94Q17.47 -52.08 21 -49.84Q24.52 -47.6 26.27 -43.93Q28.01 -40.25 28.01 -35.78Q28.01 -31.15 25.62 -27.1Q23.23 -23.04 18.23 -20.77L29.3 0H16.34L6.78 -18.57H-17.78V0ZM-17.78 -28.12H8.76Q12.32 -28.12 14.25 -30.21Q16.18 -32.29 16.18 -35.55Q16.18 -37.75 15.35 -39.3Q14.52 -40.86 12.85 -41.65Q11.18 -42.45 8.76 -42.45H-17.78Z"/><path transform="rotate(196.88 256 256) translate(256 103)" d="M-5.76 0V-41.92H-28.88V-52.08H28.88V-41.92H5.76V0Z"/><path transform="rotate(234.62 256 256) translate(256 103)" d="M-34.79 0V-52.08H-16.9L-5 -25.32Q-4.47 -24.1 -3.6 -21.94Q-2.73 -19.78 -1.78 -17.4Q-0.83 -15.01 -0.08 -13.04H0.45Q1.14 -14.78 2.05 -17.06Q2.96 -19.33 3.87 -21.53Q4.78 -23.73 5.38 -25.17L17.28 -52.08H34.79V0H23.27V-31.84Q23.27 -33.13 23.31 -34.72Q23.35 -36.31 23.42 -37.86Q23.5 -39.42 23.57 -40.55H22.97Q22.59 -39.42 21.98 -37.83Q21.38 -36.23 20.77 -34.64Q20.16 -33.05 19.63 -31.84L5.46 0H-5.76L-20.01 -31.84Q-20.69 -33.35 -21.34 -34.98Q-21.98 -36.61 -22.48 -38.09Q-22.97 -39.57 -23.35 -40.55H-23.95Q-23.88 -39.64 -23.84 -38.17Q-23.8 -36.69 -23.76 -35.06Q-23.73 -33.43 -23.73 -31.84V0Z"/><circle transform="rotate(90 256 256)" cx="256" cy="77" r="6"/><circle transform="rotate(270 256 256)" cx="256" cy="77" r="6"/><path transform="translate(183.75,318)" d="M16.61 0V-124H136.27V-99.45H47.83V-71.48H127.25V-46.75H47.83V0Z"/></g></g></svg>
+<svg class="logo-big small" viewBox="9.700 -68.700 640.960 69.900" role="img" aria-label="FRATUM"><path d="M9.7 0V-68.7H75.1V-56H24.9V-39.4H70.3V-26.7H24.9V0ZM102.6 0V-68.7H157Q164.3 -68.7 168.95 -65.75Q173.6 -62.8 175.9 -57.95Q178.2 -53.1 178.2 -47.2Q178.2 -41.1 175.05 -35.75Q171.9 -30.4 165.3 -27.4L179.9 0H162.8L150.2 -24.5H117.8V0ZM117.8 -37.1H152.8Q157.5 -37.1 160.05 -39.85Q162.6 -42.6 162.6 -46.9Q162.6 -49.8 161.5 -51.85Q160.4 -53.9 158.2 -54.95Q156 -56 152.8 -56H117.8ZM201.3 0 235.7 -68.7H252.9L287.3 0H270.6L264.1 -13.3H223.4L216.9 0ZM229.4 -25.6H258.1L250.1 -42.4Q249.6 -43.5 248.65 -45.65Q247.7 -47.8 246.75 -50.05Q245.8 -52.3 245.05 -53.95Q244.3 -55.6 244.2 -55.7H243.4Q242.5 -53.7 241.35 -51.1Q240.2 -48.5 239.15 -46.1Q238.1 -43.7 237.4 -42.3ZM323.3 0V-55.3H292.8V-68.7H369V-55.3H338.5V0ZM432.8 1.2Q419.9 1.2 411.45 -2.8Q403 -6.8 398.85 -14.15Q394.7 -21.5 394.7 -31.5V-68.7H409.9V-32.2Q409.9 -22.3 415.85 -16.9Q421.8 -11.5 432.8 -11.5Q443.8 -11.5 449.75 -16.9Q455.7 -22.3 455.7 -32.2V-68.7H470.9V-31.5Q470.9 -21.5 466.75 -14.15Q462.6 -6.8 454.2 -2.8Q445.8 1.2 432.8 1.2ZM503.7 0V-68.7H527.3L543 -33.4Q543.7 -31.8 544.85 -28.95Q546 -26.1 547.25 -22.95Q548.5 -19.8 549.5 -17.2H550.2Q551.1 -19.5 552.3 -22.5Q553.5 -25.5 554.7 -28.4Q555.9 -31.3 556.7 -33.2L572.4 -68.7H595.5V0H580.3V-42Q580.3 -43.7 580.35 -45.8Q580.4 -47.9 580.5 -49.95Q580.6 -52 580.7 -53.5H579.9Q579.4 -52 578.6 -49.9Q577.8 -47.8 577 -45.7Q576.2 -43.6 575.5 -42L556.8 0H542L523.2 -42Q522.3 -44 521.45 -46.15Q520.6 -48.3 519.95 -50.25Q519.3 -52.2 518.8 -53.5H518Q518.1 -52.3 518.15 -50.35Q518.2 -48.4 518.25 -46.25Q518.3 -44.1 518.3 -42V0Z" fill="currentColor"/><g transform="translate(609.500,-68.600) scale(0.080391)"><defs><mask id="mk-hero-sm" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="256" cy="256" r="221" fill="none" stroke="#000" stroke-width="8"/><path fill="#000" transform="translate(131.31,363)" d="M28.66 0V-214H235.18V-171.64H82.55V-123.35H219.61V-80.68H82.55V0Z"/></mask></defs><circle cx="256" cy="256" r="248" fill="currentColor" mask="url(#mk-hero-sm)"/></g></svg>
+<p class="hero-line">Streetwear in numbered drops. 30 pieces. Every piece numbered. Never restocked.</p>
+<a class="btn btn-light" href="#drop">Shop Drop #001</a>
+</div>
+<p class="credit">AI-generated campaign image</p>
+</section>
+
+<style>
+.drop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5vw,72px);align-items:start}
+.shot{position:relative;margin:0;aspect-ratio:4/5;background:var(--sunken)}
+.shot img{position:absolute;inset:5%;width:90%;height:90%;object-fit:contain;display:block}
+.thumbs{display:flex;gap:10px;margin-top:10px}
+.thumb{width:min(84px,23%);aspect-ratio:4/5;padding:6px;border:1px solid var(--line);background:var(--sunken);cursor:pointer}
+.thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.thumb[aria-pressed=true]{border:2px solid var(--ink)}
+.info{display:grid;gap:18px;position:sticky;top:120px}
+.tag{display:inline-flex;margin:0;border:1px solid var(--ink);width:max-content}
+.tag span{display:inline-flex;align-items:center;gap:8px;padding:5px 10px}
+.tag span+span{border-left:1px solid var(--ink)}
+.info h2{font-size:clamp(28px,3.4vw,40px)}
+.price{margin:0;font:400 20px var(--mono)}
+.sizes{border:0;margin:0;padding:0;display:grid;gap:10px}
+.sizes legend{padding:0;margin-bottom:10px;width:100%;display:flex;justify-content:space-between}
+.sizes legend a{text-underline-offset:3px}
+.size-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.size{position:relative;display:grid;place-items:center;height:56px;border:1px solid var(--ink);font:500 15px var(--mono);letter-spacing:.08em;cursor:pointer}
+.size input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.size:has(input:checked){background:var(--inv);color:var(--inv-ink)}
+.size:has(input:focus-visible){outline:2px solid var(--signal);outline-offset:2px}
+.size.sold{color:var(--muted);border-color:var(--line);cursor:not-allowed;background:linear-gradient(to top right,transparent calc(50% - .5px),var(--subtle) calc(50% - .5px),var(--subtle) calc(50% + .5px),transparent calc(50% + .5px))}
+.stock{margin:0;min-height:20px}
+.stock.low{color:var(--signal)}
+.wide{width:100%}
+.btn-dark{background:var(--inv);color:var(--inv-ink);border-color:var(--inv)}
+.btn-dark:hover{background:transparent;color:var(--ink);border-color:var(--ink)}
+.info details{border-top:1px solid var(--line);padding:14px 0}
+.info details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 12px var(--display);letter-spacing:.14em;text-transform:uppercase;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";font:400 18px var(--mono);line-height:12px}
+details[open] summary::after{content:"−"}
+details p{margin:12px 0 0;color:var(--muted)}
+</style>
+<section class="band" id="drop" aria-labelledby="drop-h">
+<div class="wrap drop-grid">
+<div>
+<figure class="shot" id="shot">
+<img id="shot-img" src="img/tee-dubai-front.webp" alt="Heavyweight tee in jet, front: FRATUM logo on the chest">
+</figure>
+<div class="thumbs" role="group" aria-label="Product views">
+<button class="thumb" type="button" aria-pressed="true" data-src="img/tee-dubai-front.webp" data-alt="Heavyweight tee in jet, front: FRATUM logo on the chest"><img src="img/tee-dubai-front.webp" alt=""><span class="vh">Front</span></button>
+<button class="thumb" type="button" aria-pressed="false" data-src="img/tee-dubai-back.webp" data-alt="Heavyweight tee in jet, back: FRATUM logo with the coin, DUBAI beneath"><img src="img/tee-dubai-back.webp" alt=""><span class="vh">Back</span></button>
+<button class="thumb" type="button" aria-pressed="false" data-src="img/tee-dubai-back-detail.webp" data-alt="The back print, close up: FRATUM with the coin, DUBAI beneath"><img src="img/tee-dubai-back-detail.webp" alt=""><span class="vh">Back print, close up</span></button>
+<button class="thumb" type="button" aria-pressed="false" data-src="img/tee-dubai-sleeve.webp" data-alt="Heavyweight tee in jet, side: #001 on the sleeve"><img src="img/tee-dubai-sleeve.webp" alt=""><span class="vh">Sleeve</span></button>
+</div>
+</div>
+<div class="info">
+<p class="tag label"><span>#001</span><span>Dubai</span><span><i class="dot" aria-hidden="true"></i>Live</span></p>
+<h2 id="drop-h">Dubai tee — Jet</h2>
+<p class="price" id="price">€85.00</p>
+<fieldset class="sizes">
+<legend class="label"><span>Size</span><a href="#sizing">Size guide</a></legend>
+<div class="size-row" id="size-row">
+<label class="size"><input type="radio" name="size" id="size-s" value="S">S</label>
+<label class="size"><input type="radio" name="size" id="size-m" value="M">M</label>
+<label class="size"><input type="radio" name="size" id="size-l" value="L">L</label>
+</div>
+</fieldset>
+<p class="stock label" id="stock" aria-live="polite"></p>
+<button class="btn btn-dark wide" type="button" id="add">Add to bag <span class="meta" id="add-price">€85.00</span></button>
+<p class="note" style="margin:0">Every piece is numbered. Yours, No. 01 to 30, is woven into its neck label.</p>
+<details><summary>Fit</summary><p>Boxy, with a dropped shoulder. Unisex, cut for men: take your usual size for an oversized fit, and if you normally wear XL, take L. Women, size down one.</p></details>
+<details><summary>Fabric</summary><p>Heavyweight cotton jersey, garment dyed jet black. Screen printed in off-white.</p></details>
+<details open><summary>Prints</summary><p>Front: the FRATUM logo across the chest. Back: the FRATUM logo with the coin, DUBAI beneath. Sleeve: #001, the drop number.</p></details>
+<p class="note" style="margin:0">Sample price and fabric details. Set yours before launch.</p>
+</div>
+</div>
+</section>
+
+<style>
+.promise{background:var(--inv);color:var(--inv-ink);overflow:hidden}
+.promise p{margin:0;font:600 clamp(30px,4.2vw,60px)/1.08 var(--display);letter-spacing:.04em;text-transform:uppercase}
+.promise p span{display:block}
+@media (min-width:900px){.promise p span{white-space:nowrap}}
+</style>
+<section class="band promise" aria-label="The FRATUM promise">
+<div class="wrap"><p><span>Made in one run.</span><span>Every piece numbered.</span><span>Never restocked.</span></p></div>
+</section>
+
+<style>
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(32px,6vw,96px);align-items:center}
+.coin-legend{display:block;width:min(100%,460px);height:auto;margin-inline:auto;color:var(--ink)}
+.story h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:24px}
+.story p{max-width:60ch;margin:0 0 16px;font-size:17px}
+.story p:last-child{color:var(--muted)}
+</style>
+<section class="band story" id="story" aria-labelledby="story-h">
+<div class="wrap story-grid">
+<svg class="coin-legend" viewBox="0 0 512 512" role="img" aria-label="The FRATUM coin"><g fill="none" stroke="currentColor"><circle cx="256" cy="256" r="240" stroke-width="16"/><circle cx="256" cy="256" r="140" stroke-width="4"/></g><g fill="currentColor"><circle cx="256" cy="35" r="5"/><circle cx="279.1" cy="36.21" r="5"/><circle cx="301.95" cy="39.83" r="5"/><circle cx="324.29" cy="45.82" r="5"/><circle cx="345.89" cy="54.11" r="5"/><circle cx="366.5" cy="64.61" r="5"/><circle cx="385.9" cy="77.21" r="5"/><circle cx="403.88" cy="91.76" r="5"/><circle cx="420.24" cy="108.12" r="5"/><circle cx="434.79" cy="126.1" r="5"/><circle cx="447.39" cy="145.5" r="5"/><circle cx="457.89" cy="166.11" r="5"/><circle cx="466.18" cy="187.71" r="5"/><circle cx="472.17" cy="210.05" r="5"/><circle cx="475.79" cy="232.9" r="5"/><circle cx="477" cy="256" r="5"/><circle cx="475.79" cy="279.1" r="5"/><circle cx="472.17" cy="301.95" r="5"/><circle cx="466.18" cy="324.29" r="5"/><circle cx="457.89" cy="345.89" r="5"/><circle cx="447.39" cy="366.5" r="5"/><circle cx="434.79" cy="385.9" r="5"/><circle cx="420.24" cy="403.88" r="5"/><circle cx="403.88" cy="420.24" r="5"/><circle cx="385.9" cy="434.79" r="5"/><circle cx="366.5" cy="447.39" r="5"/><circle cx="345.89" cy="457.89" r="5"/><circle cx="324.29" cy="466.18" r="5"/><circle cx="301.95" cy="472.17" r="5"/><circle cx="279.1" cy="475.79" r="5"/><circle cx="256" cy="477" r="5"/><circle cx="232.9" cy="475.79" r="5"/><circle cx="210.05" cy="472.17" r="5"/><circle cx="187.71" cy="466.18" r="5"/><circle cx="166.11" cy="457.89" r="5"/><circle cx="145.5" cy="447.39" r="5"/><circle cx="126.1" cy="434.79" r="5"/><circle cx="108.12" cy="420.24" r="5"/><circle cx="91.76" cy="403.88" r="5"/><circle cx="77.21" cy="385.9" r="5"/><circle cx="64.61" cy="366.5" r="5"/><circle cx="54.11" cy="345.89" r="5"/><circle cx="45.82" cy="324.29" r="5"/><circle cx="39.83" cy="301.95" r="5"/><circle cx="36.21" cy="279.1" r="5"/><circle cx="35" cy="256" r="5"/><circle cx="36.21" cy="232.9" r="5"/><circle cx="39.83" cy="210.05" r="5"/><circle cx="45.82" cy="187.71" r="5"/><circle cx="54.11" cy="166.11" r="5"/><circle cx="64.61" cy="145.5" r="5"/><circle cx="77.21" cy="126.1" r="5"/><circle cx="91.76" cy="108.12" r="5"/><circle cx="108.12" cy="91.76" r="5"/><circle cx="126.1" cy="77.21" r="5"/><circle cx="145.5" cy="64.61" r="5"/><circle cx="166.11" cy="54.11" r="5"/><circle cx="187.71" cy="45.82" r="5"/><circle cx="210.05" cy="39.83" r="5"/><circle cx="232.9" cy="36.21" r="5"/><path transform="rotate(-58.37 256 256) translate(256 103)" d="M-24.79 0V-52.08H24.79V-42.45H-13.27V-29.87H21.15V-20.24H-13.27V0Z"/><path transform="rotate(-18.81 256 256) translate(256 103)" d="M-29.3 0V-52.08H11.94Q17.47 -52.08 21 -49.84Q24.52 -47.6 26.27 -43.93Q28.01 -40.25 28.01 -35.78Q28.01 -31.15 25.62 -27.1Q23.23 -23.04 18.23 -20.77L29.3 0H16.34L6.78 -18.57H-17.78V0ZM-17.78 -28.12H8.76Q12.32 -28.12 14.25 -30.21Q16.18 -32.29 16.18 -35.55Q16.18 -37.75 15.35 -39.3Q14.52 -40.86 12.85 -41.65Q11.18 -42.45 8.76 -42.45H-17.78Z"/><path transform="rotate(16.88 256 256) translate(256 103)" d="M-5.76 0V-41.92H-28.88V-52.08H28.88V-41.92H5.76V0Z"/><path transform="rotate(54.62 256 256) translate(256 103)" d="M-34.79 0V-52.08H-16.9L-5 -25.32Q-4.47 -24.1 -3.6 -21.94Q-2.73 -19.78 -1.78 -17.4Q-0.83 -15.01 -0.08 -13.04H0.45Q1.14 -14.78 2.05 -17.06Q2.96 -19.33 3.87 -21.53Q4.78 -23.73 5.38 -25.17L17.28 -52.08H34.79V0H23.27V-31.84Q23.27 -33.13 23.31 -34.72Q23.35 -36.31 23.42 -37.86Q23.5 -39.42 23.57 -40.55H22.97Q22.59 -39.42 21.98 -37.83Q21.38 -36.23 20.77 -34.64Q20.16 -33.05 19.63 -31.84L5.46 0H-5.76L-20.01 -31.84Q-20.69 -33.35 -21.34 -34.98Q-21.98 -36.61 -22.48 -38.09Q-22.97 -39.57 -23.35 -40.55H-23.95Q-23.88 -39.64 -23.84 -38.17Q-23.8 -36.69 -23.76 -35.06Q-23.73 -33.43 -23.73 -31.84V0Z"/><path transform="rotate(121.63 256 256) translate(256 103)" d="M-24.79 0V-52.08H24.79V-42.45H-13.27V-29.87H21.15V-20.24H-13.27V0Z"/><path transform="rotate(161.19 256 256) translate(256 103)" d="M-29.3 0V-52.08H11.94Q17.47 -52.08 21 -49.84Q24.52 -47.6 26.27 -43.93Q28.01 -40.25 28.01 -35.78Q28.01 -31.15 25.62 -27.1Q23.23 -23.04 18.23 -20.77L29.3 0H16.34L6.78 -18.57H-17.78V0ZM-17.78 -28.12H8.76Q12.32 -28.12 14.25 -30.21Q16.18 -32.29 16.18 -35.55Q16.18 -37.75 15.35 -39.3Q14.52 -40.86 12.85 -41.65Q11.18 -42.45 8.76 -42.45H-17.78Z"/><path transform="rotate(196.88 256 256) translate(256 103)" d="M-5.76 0V-41.92H-28.88V-52.08H28.88V-41.92H5.76V0Z"/><path transform="rotate(234.62 256 256) translate(256 103)" d="M-34.79 0V-52.08H-16.9L-5 -25.32Q-4.47 -24.1 -3.6 -21.94Q-2.73 -19.78 -1.78 -17.4Q-0.83 -15.01 -0.08 -13.04H0.45Q1.14 -14.78 2.05 -17.06Q2.96 -19.33 3.87 -21.53Q4.78 -23.73 5.38 -25.17L17.28 -52.08H34.79V0H23.27V-31.84Q23.27 -33.13 23.31 -34.72Q23.35 -36.31 23.42 -37.86Q23.5 -39.42 23.57 -40.55H22.97Q22.59 -39.42 21.98 -37.83Q21.38 -36.23 20.77 -34.64Q20.16 -33.05 19.63 -31.84L5.46 0H-5.76L-20.01 -31.84Q-20.69 -33.35 -21.34 -34.98Q-21.98 -36.61 -22.48 -38.09Q-22.97 -39.57 -23.35 -40.55H-23.95Q-23.88 -39.64 -23.84 -38.17Q-23.8 -36.69 -23.76 -35.06Q-23.73 -33.43 -23.73 -31.84V0Z"/><circle transform="rotate(90 256 256)" cx="256" cy="77" r="6"/><circle transform="rotate(270 256 256)" cx="256" cy="77" r="6"/><path transform="translate(183.75,318)" d="M16.61 0V-124H136.27V-99.45H47.83V-71.48H127.25V-46.75H47.83V0Z"/></g></svg>
+<div>
+<h2 id="story-h">From the Latin frater: brother</h2>
+<p>FRATUM makes streetwear for the people you stand next to. Each drop is one run of 30 pieces in S, M and L, cut boxy for men and worn by anyone. When it sells out, it's gone.</p>
+<p>The coin is our seal, struck from Roman coinage: a raised rim, a beaded edge, the F at its centre and FRTM around it twice. You'll find it on every box we send.</p>
+</div>
+</div>
+</section>
+
+<style>
+.how{border-top:1px solid var(--line)}
+.how h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:clamp(28px,4vw,48px)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.steps li{background:var(--bg);padding:22px 20px 26px;display:grid;gap:10px;align-content:start}
+.steps b{font:600 13px var(--display);letter-spacing:.14em;text-transform:uppercase}
+.steps span{color:var(--muted);font-size:15px}
+.steps .now{background:var(--inv);color:var(--inv-ink)}
+.steps .now span{color:inherit;opacity:.8}
+</style>
+<section class="band how" id="how" aria-labelledby="how-h">
+<div class="wrap">
+<h2 id="how-h">How a drop works</h2>
+<ol class="steps">
+<li><b>Announced</b><span>Seven days before: the number, the run and the release time.</span></li>
+<li><b>Revealed</b><span>Three days before: the pieces, the prices and the sizes.</span></li>
+<li class="now"><b>Live</b><span>One fixed time, the same for everyone. Drop #001 is here now.</span></li>
+<li><b>Sold out</b><span>Size by size, then the whole drop.</span></li>
+<li><b>Archive</b><span>The page stays up. Nothing is ever restocked.</span></li>
+</ol>
+</div>
+</section>
+
+<style>
+.sizing{background:var(--raised)}
+.size-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px);align-items:start}
+.sizing h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:20px}
+.sizing p{margin:0 0 12px;max-width:52ch}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font:400 16px var(--mono)}
+th{font:600 12px var(--display);letter-spacing:.14em;text-transform:uppercase;text-align:left;padding:12px 10px;border-bottom:2px solid var(--ink)}
+td{padding:14px 10px;border-bottom:1px solid var(--line)}
+</style>
+<section class="band sizing" id="sizing" aria-labelledby="sizing-h">
+<div class="wrap size-grid">
+<div>
+<h2 id="sizing-h">Sizing</h2>
+<p>Unisex, cut for men. Boxy, with a dropped shoulder. Measure a tee you love flat and compare.</p>
+<p>Women, size down one. If you normally wear XL, take L.</p>
+<p class="note">Sample measurements. Replace them with your factory's spec.</p>
+</div>
+<div class="scroll">
+<table>
+<thead><tr><th>Size</th><th>Chest, flat</th><th>Length</th><th>Sleeve</th></tr></thead>
+<tbody>
+<tr><td>S</td><td>56 cm</td><td>70 cm</td><td>22 cm</td></tr>
+<tr><td>M</td><td>58 cm</td><td>71 cm</td><td>23 cm</td></tr>
+<tr><td>L</td><td>60 cm</td><td>72 cm</td><td>24 cm</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<style>
+.faq .wrap{max-width:880px}
+.faq h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:28px}
+.faq details{border-top:1px solid var(--line);padding:20px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{font-size:13px}
+.faq p{font-size:16px}
+</style>
+<section class="band faq" id="faq" aria-labelledby="faq-h">
+<div class="wrap">
+<h2 id="faq-h">Questions</h2>
+<details><summary>Will Drop #001 come back?</summary><p>No. Every drop is made once. A style can only return in a new drop, with a new number and a new run.</p></details>
+<details><summary>What does the number on my piece mean?</summary><p>Each of the 30 pieces carries its own number, from No. 01/30 to No. 30/30, woven into the neck label and written on the hang tag.</p></details>
+<details><summary>Which size should I get?</summary><p>The cut is boxy. Take your usual size for an oversized fit, or one down for a closer fit. Women, size down one. If you normally wear XL, take L.</p></details>
+<details><summary>When is the next drop?</summary><p>Every drop is announced on Instagram seven days before it goes live.</p></details>
+<details><summary>Delivery and returns</summary><p>Sample answer: add your delivery areas, times and returns policy here before launch.</p></details>
+</div>
+</section>
+
+<style>
+.notify{background:var(--inv);color:var(--inv-ink)}
+.notify-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px;align-items:end}
+.notify h2{font-size:clamp(28px,4vw,52px)}
+.notify form{display:grid;gap:10px}
+.notify label{font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.field{display:flex;flex-wrap:wrap;gap:8px}
+.field input{flex:1 1 220px;min-height:52px;padding:0 16px;border:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:16px var(--sans)}
+.field input::placeholder{color:inherit;opacity:.6}
+.notify .btn{background:var(--inv-ink);color:var(--inv);border-color:var(--inv-ink)}
+.form-msg{margin:0;min-height:24px;font-size:15px}
+</style>
+<section class="band notify" id="notify" aria-labelledby="notify-h">
+<div class="wrap notify-grid">
+<h2 id="notify-h">Get the next drop first</h2>
+<form id="notify-form" novalidate>
+<label for="email">Email</label>
+<div class="field"><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"><button class="btn" type="submit">Notify me</button></div>
+<p class="form-msg" id="notify-msg" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+
+<style>
+.foot{padding:clamp(48px,7vw,88px) var(--gut) 32px;display:grid;justify-items:center;gap:28px;text-align:center;border-top:1px solid var(--line)}
+.foot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px}
+.foot a{font:600 12px var(--display);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:inline-block;padding:12px 0}
+.coin{display:block;width:60px;height:60px;color:var(--ink)}
+.foot p{margin:0}
+</style>
+<footer class="foot">
+<ul>
+<li><a href="#drop">Drop #001</a></li>
+<li><a href="#story">Story</a></li>
+<li><a href="#how">How drops work</a></li>
+<li><a href="#sizing">Sizing</a></li>
+<li><a href="#faq">Questions</a></li>
+</ul>
+<svg class="coin" viewBox="0 0 512 512" role="img" aria-label="The FRATUM coin"><g fill="none" stroke="currentColor"><circle cx="256" cy="256" r="241" stroke-width="14"/></g><g fill="currentColor"><circle cx="256" cy="45" r="6.5"/><circle cx="283.54" cy="46.81" r="6.5"/><circle cx="310.61" cy="52.19" r="6.5"/><circle cx="336.75" cy="61.06" r="6.5"/><circle cx="361.5" cy="73.27" r="6.5"/><circle cx="384.45" cy="88.6" r="6.5"/><circle cx="405.2" cy="106.8" r="6.5"/><circle cx="423.4" cy="127.55" r="6.5"/><circle cx="438.73" cy="150.5" r="6.5"/><circle cx="450.94" cy="175.25" r="6.5"/><circle cx="459.81" cy="201.39" r="6.5"/><circle cx="465.19" cy="228.46" r="6.5"/><circle cx="467" cy="256" r="6.5"/><circle cx="465.19" cy="283.54" r="6.5"/><circle cx="459.81" cy="310.61" r="6.5"/><circle cx="450.94" cy="336.75" r="6.5"/><circle cx="438.73" cy="361.5" r="6.5"/><circle cx="423.4" cy="384.45" r="6.5"/><circle cx="405.2" cy="405.2" r="6.5"/><circle cx="384.45" cy="423.4" r="6.5"/><circle cx="361.5" cy="438.73" r="6.5"/><circle cx="336.75" cy="450.94" r="6.5"/><circle cx="310.61" cy="459.81" r="6.5"/><circle cx="283.54" cy="465.19" r="6.5"/><circle cx="256" cy="467" r="6.5"/><circle cx="228.46" cy="465.19" r="6.5"/><circle cx="201.39" cy="459.81" r="6.5"/><circle cx="175.25" cy="450.94" r="6.5"/><circle cx="150.5" cy="438.73" r="6.5"/><circle cx="127.55" cy="423.4" r="6.5"/><circle cx="106.8" cy="405.2" r="6.5"/><circle cx="88.6" cy="384.45" r="6.5"/><circle cx="73.27" cy="361.5" r="6.5"/><circle cx="61.06" cy="336.75" r="6.5"/><circle cx="52.19" cy="310.61" r="6.5"/><circle cx="46.81" cy="283.54" r="6.5"/><circle cx="45" cy="256" r="6.5"/><circle cx="46.81" cy="228.46" r="6.5"/><circle cx="52.19" cy="201.39" r="6.5"/><circle cx="61.06" cy="175.25" r="6.5"/><circle cx="73.27" cy="150.5" r="6.5"/><circle cx="88.6" cy="127.55" r="6.5"/><circle cx="106.8" cy="106.8" r="6.5"/><circle cx="127.55" cy="88.6" r="6.5"/><circle cx="150.5" cy="73.27" r="6.5"/><circle cx="175.25" cy="61.06" r="6.5"/><circle cx="201.39" cy="52.19" r="6.5"/><circle cx="228.46" cy="46.81" r="6.5"/><path transform="translate(156.95,341)" d="M22.77 0V-170H186.83V-136.35H65.57V-97.99H174.45V-64.09H65.57V0Z"/></g></svg>
+<p class="label">© FRATUM. Made in one run. Every piece numbered. Never restocked.</p>
+<p class="note">Preview of the FRATUM shop. Checkout and sign-ups switch on at launch.</p>
+</footer>
+
+<style>
+dialog{border:0;padding:0;max-width:none;max-height:none;background:var(--raised);color:var(--ink)}
+dialog::backdrop{background:rgba(11,11,11,.55)}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(440px,100vw);height:100%;margin:0 0 0 auto;display:none;flex-direction:column}
+.drawer[open]{display:flex}
+.drawer.left{inset:0 auto 0 0;margin:0 auto 0 0}
+.d-head{display:flex;justify-content:space-between;align-items:center;min-height:64px;padding:0 24px;border-bottom:1px solid var(--line)}
+.d-head h2{font-size:14px;letter-spacing:.14em}
+.x{min-width:44px;min-height:44px;border:0;background:none;color:inherit;font:600 12px var(--display);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.d-body{flex:1;overflow:auto;padding:8px 24px}
+.d-foot{padding:20px 24px 28px;border-top:1px solid var(--line);display:grid;gap:12px}
+.menu-links{list-style:none;margin:0;padding:12px 0;display:grid}
+.menu-links a{display:block;padding:14px 0;font:600 clamp(22px,5vw,28px)/1.1 var(--display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--line)}
+.item{display:grid;grid-template-columns:72px 1fr auto;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.item img{width:72px;aspect-ratio:4/5;object-fit:contain;background:var(--sunken);padding:6px}
+.item h3{font-size:12px;letter-spacing:.14em;margin-bottom:6px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);margin-top:10px}
+.qty button{width:40px;height:40px;border:0;background:none;color:inherit;font:500 16px var(--mono);cursor:pointer}
+.qty span{min-width:28px;text-align:center;font:500 14px var(--mono)}
+.rm{border:0;background:none;color:var(--muted);font-size:13px;text-decoration:underline;cursor:pointer;padding:10px 0 0}
+.empty{padding:40px 0;color:var(--muted)}
+.row{display:flex;justify-content:space-between;font:400 16px var(--mono)}
+.modal{width:min(480px,calc(100vw - 32px));padding:28px;margin:auto}
+.modal h2{font-size:18px;margin-bottom:12px}
+.modal p{margin:0 0 20px;color:var(--muted)}
+</style>
+<dialog class="drawer left" id="menu" aria-labelledby="menu-h">
+<div class="d-head"><h2 id="menu-h">Menu</h2><button class="x" type="button" data-close>Close</button></div>
+<div class="d-body">
+<ul class="menu-links">
+<li><a href="#drop" data-close>Drop #001 — Dubai</a></li>
+<li><a href="#story" data-close>Story</a></li>
+<li><a href="#how" data-close>How drops work</a></li>
+<li><a href="#sizing" data-close>Sizing</a></li>
+<li><a href="#faq" data-close>Questions</a></li>
+<li><a href="#notify" data-close>Get the next drop</a></li>
+</ul>
+</div>
+</dialog>
+
+<dialog class="drawer" id="bag" aria-labelledby="bag-h">
+<div class="d-head"><h2 id="bag-h">Bag</h2><button class="x" type="button" data-close>Close</button></div>
+<div class="d-body" id="bag-items"></div>
+<div class="d-foot">
+<div class="row"><span>Subtotal</span><span id="subtotal">€0.00</span></div>
+<p class="note" style="margin:0">Delivery and taxes are added at checkout.</p>
+<button class="btn btn-dark wide" type="button" id="checkout">Checkout</button>
+</div>
+</dialog>
+
+<dialog class="modal" id="checkout-note" aria-labelledby="co-h">
+<h2 id="co-h">Checkout opens at launch</h2>
+<p>This is a preview of the FRATUM shop, so no payment is taken and nothing is ordered. Your bag stays in this browser.</p>
+<button class="btn btn-dark" type="button" data-close>Back to the shop</button>
+</dialog>
+
+<script>
+{
+const SHOP = {
+  locale: 'en-IE', currency: 'EUR',
+  product: { id: 'tee-dubai', name: 'Dubai tee — Jet', price: 85, img: 'img/tee-dubai-front.webp', stock: { S: 6, M: 11, L: 13 } }
+};
+const P = SHOP.product;
+const money = n => new Intl.NumberFormat(SHOP.locale, { style: 'currency', currency: SHOP.currency }).format(n);
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const KEY = 'fratum-bag-v1';
+let bag = [];
+try { bag = JSON.parse(localStorage.getItem(KEY) || '[]').filter(i => i && P.stock[i.size] && i.qty > 0); } catch (e) { bag = []; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(bag)); } catch (e) {} };
+const inBag = size => bag.filter(i => i.size === size).reduce((n, i) => n + i.qty, 0);
+const left = size => P.stock[size] - inBag(size);
+
+$('#price').textContent = money(P.price);
+$('#add-price').textContent = money(P.price);
+
+/* sizes and stock */
+const stockEl = $('#stock');
+function chosen() { const r = $('input[name=size]:checked'); return r ? r.value : null; }
+function paintSizes() {
+  $$('input[name=size]').forEach(r => {
+    const n = left(r.value), lab = r.closest('.size');
+    lab.classList.toggle('sold', n <= 0);
+    r.disabled = n <= 0;
+    r.setAttribute('aria-label', n <= 0 ? r.value + ', sold out' : r.value);
+    if (n <= 0 && r.checked) r.checked = false;
+  });
+  const s = chosen();
+  stockEl.classList.remove('low');
+  if (!s) { stockEl.textContent = ''; return; }
+  const n = left(s);
+  stockEl.textContent = n <= 10 ? n + ' left in ' + s : 'In stock';
+  stockEl.classList.toggle('low', n <= 10);
+}
+$('#size-row').addEventListener('change', paintSizes);
+
+/* bag */
+const count = $('#bag-count');
+function paintBag() {
+  count.textContent = bag.reduce((n, i) => n + i.qty, 0);
+  const box = $('#bag-items');
+  if (!bag.length) { box.innerHTML = '<p class="empty">Your bag is empty.</p>'; }
+  else box.innerHTML = bag.map((i, k) =>
+    '<div class="item"><img src="' + P.img + '" alt="">' +
+    '<div><h3>' + P.name + '</h3><p class="label" style="margin:0">Size ' + i.size + ' · #001 Dubai</p>' +
+    '<div class="qty"><button type="button" data-dec="' + k + '" aria-label="One fewer">−</button><span>' + i.qty + '</span>' +
+    '<button type="button" data-inc="' + k + '" aria-label="One more"' + (left(i.size) <= 0 ? ' disabled' : '') + '>+</button></div>' +
+    '<br><button class="rm" type="button" data-rm="' + k + '">Remove</button></div>' +
+    '<span class="label">' + money(P.price * i.qty) + '</span></div>').join('');
+  $('#subtotal').textContent = money(bag.reduce((n, i) => n + i.qty * P.price, 0));
+  $('#checkout').disabled = !bag.length;
+  paintSizes();
+}
+$('#bag-items').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const k = +(b.dataset.inc ?? b.dataset.dec ?? b.dataset.rm);
+  if (b.dataset.inc != null && left(bag[k].size) > 0) bag[k].qty++;
+  if (b.dataset.dec != null) bag[k].qty--;
+  if (b.dataset.rm != null) bag[k].qty = 0;
+  bag = bag.filter(i => i.qty > 0); save(); paintBag();
+});
+$('#add').addEventListener('click', () => {
+  const s = chosen();
+  if (!s) { stockEl.textContent = 'Choose a size first'; stockEl.classList.add('low'); $('#size-s').focus(); return; }
+  if (left(s) <= 0) { paintSizes(); return; }
+  const hit = bag.find(i => i.size === s);
+  if (hit) hit.qty++; else bag.push({ id: P.id, size: s, qty: 1 });
+  save(); paintBag(); $('#bag').showModal();
+});
+
+/* dialogs */
+$('#menu-open').addEventListener('click', () => $('#menu').showModal());
+$('#bag-open').addEventListener('click', () => $('#bag').showModal());
+$('#checkout').addEventListener('click', () => { $('#bag').close(); $('#checkout-note').showModal(); });
+$$('dialog').forEach(d => {
+  d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
+});
+
+/* gallery */
+$$('.thumb').forEach(t => t.addEventListener('click', () => {
+  $$('.thumb').forEach(x => x.setAttribute('aria-pressed', x === t ? 'true' : 'false'));
+  const img = $('#shot-img'); img.src = t.dataset.src; img.alt = t.dataset.alt;
+}));
+
+/* notify: honest about the preview */
+$('#notify-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = $('#email').value.trim(), msg = $('#notify-msg');
+  msg.textContent = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)
+    ? 'Sign-ups switch on at launch, so this preview has not saved your email.'
+    : 'Enter an email address like you@example.com.';
+});
+
+/* header turns solid once the hero has scrolled past */
+const top = $('#top');
+const solid = () => top.classList.toggle('solid', scrollY > 24);
+addEventListener('scroll', solid, { passive: true }); solid();
+
+paintBag();
+
+/* pixelated shake, hero only: the hero image breaks into blocks and jitters in step with scroll speed */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const dpr = Math.min(2, devicePixelRatio || 1);
+const small = document.createElement('canvas'), sctx = small.getContext('2d');
+const targets = $$('.hero .px').map(fig => ({ fig, img: fig.querySelector('img'), cv: fig.querySelector('canvas'), fit: fig.dataset.fit, py: +(fig.dataset.py || 0.5), vis: false }));
+targets.forEach(t => t.ctx = t.cv.getContext('2d'));
+const sizeObs = new ResizeObserver(() => targets.forEach(t => { const r = t.cv.getBoundingClientRect(); t.cv.width = Math.max(1, Math.round(r.width * dpr)); t.cv.height = Math.max(1, Math.round(r.height * dpr)); }));
+targets.forEach(t => sizeObs.observe(t.cv));
+const seeObs = new IntersectionObserver(es => es.forEach(e => { const t = targets.find(x => x.cv === e.target); if (t) t.vis = e.isIntersecting; }));
+targets.forEach(t => seeObs.observe(t.cv));
+const shakers = $$('.hero .shake');
+
+function fitRect(iw, ih, W, H, fit, py) {
+  const s = fit === 'cover' ? Math.max(W / iw, H / ih) : Math.min(W / iw, H / ih);
+  const w = iw * s, h = ih * s;
+  return { x: (W - w) / 2, y: fit === 'cover' ? (H - h) * py : (H - h) / 2, w, h };
+}
+function drawPx(t, k) {
+  const { cv, ctx, img } = t, W = cv.width, H = cv.height;
+  if (!img.complete || !img.naturalWidth || !W) return;
+  const block = Math.max(1, Math.round((1 + k * k * 34) * dpr));
+  const sw = Math.max(1, Math.round(W / block)), sh = Math.max(1, Math.round(H / block));
+  small.width = sw; small.height = sh;
+  const r = fitRect(img.naturalWidth, img.naturalHeight, sw, sh, t.fit, t.py);
+  sctx.clearRect(0, 0, sw, sh);
+  sctx.drawImage(img, r.x, r.y, r.w, r.h);
+  ctx.clearRect(0, 0, W, H);
+  ctx.imageSmoothingEnabled = false;
+  const dx = (Math.random() - 0.5) * k * 30 * dpr, dy = (Math.random() - 0.5) * k * 14 * dpr;
+  ctx.drawImage(small, 0, 0, sw, sh, dx, dy, W, H);
+  const slices = Math.round(k * 5);
+  for (let i = 0; i < slices; i++) {
+    const y = Math.random() * H, h = (0.02 + Math.random() * 0.07) * H, off = (Math.random() - 0.5) * k * 90 * dpr;
+    ctx.drawImage(cv, 0, y, W, h, off, y, W, h);
+  }
+}
+let lastY = scrollY, energy = 0, k = 0, running = false;
+function rest() {
+  running = false; k = 0; energy = 0;
+  targets.forEach(t => t.fig.classList.remove('glitch'));
+  shakers.forEach(el => el.style.transform = '');
+}
+function frame() {
+  k += (energy - k) * 0.45;
+  energy *= 0.84;
+  if (k < 0.02 && energy < 0.02) { rest(); return; }
+  targets.forEach(t => { if (t.vis) { t.fig.classList.add('glitch'); drawPx(t, k); } });
+  shakers.forEach(el => el.style.transform = 'translate(' + ((Math.random() - 0.5) * k * 10).toFixed(1) + 'px,' + ((Math.random() - 0.5) * k * 5).toFixed(1) + 'px)');
+  requestAnimationFrame(frame);
+}
+addEventListener('scroll', () => {
+  const y = scrollY, v = Math.abs(y - lastY); lastY = y;
+  if (reduce.matches) return;
+  energy = Math.min(1, energy + v / 140);
+  if (!running) { running = true; requestAnimationFrame(frame); }
+}, { passive: true });
+reduce.addEventListener('change', () => { if (reduce.matches) rest(); });
+}
+</script>
+</body>
+</html>
