@@ -75,15 +75,17 @@
 
   async function setup() {
     const get = (n, how) => fetch(BASE + n).then(r => { if (!r.ok) throw new Error(n + ' ' + r.status); return r[how](); });
-    const [buf, map, ...imgs] = await Promise.all([
-      get('tee.bin', 'arrayBuffer'), get('tee.json', 'json'),
+    const [mesh, ...imgs] = await Promise.all([
+      get('tee.json', 'json'),
       ...['front', 'back', 'left', 'right'].map(n => loadImage(BASE + 'tee-' + n + '.webp')),
     ]);
-    const [nV, nI] = new Uint32Array(buf, 0, 2);
-    const pos = new Float32Array(buf, 8, nV * 3);
-    const nor = new Int8Array(buf, 8 + nV * 12, nV * 4);
-    const idx = new Uint16Array(buf, 8 + nV * 16, nI);
-    count = nI;
+    const bytes = b64 => { const s = atob(b64), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return u.buffer; };
+    const q = new Int16Array(bytes(mesh.pos)), pos = new Float32Array(q.length);
+    for (let i = 0; i < q.length; i++) pos[i] = q[i] * mesh.pscale;
+    const nor = new Int8Array(bytes(mesh.nor));
+    const idx = new Uint16Array(bytes(mesh.idx));
+    count = mesh.ni;
+    const map = mesh;
 
     prog = gl.createProgram();
     gl.attachShader(prog, shader(gl.VERTEX_SHADER, VS)); gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, FS));
