@@ -1,6 +1,6 @@
 # FRATUM
 
-The shop for FRATUM: streetwear in numbered drops. 30 pieces. Every piece numbered. Never restocked.
+The shop for FRATUM: streetwear in numbered drops. 30 pieces a drop. Never restocked. #001 on the shoulder is the drop number.
 
 Current drop: **#001 — Dubai** (heavyweight tee in jet).
 
