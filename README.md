@@ -50,3 +50,14 @@ Sign-ups go into the `waitlist` table (email, size, drop_no, created_at) of the 
 ## History
 
 The earlier Next.js version of the shop (May 2026) is kept on the `archive/nextjs-may-2026` branch.
+
+## /secret
+
+`secret.html` (served at `/secret`) is a hidden page: nothing on the site links to it, it is `noindex, nofollow`
+(meta tag and `X-Robots-Tag` header), and it is deliberately **not** listed in `robots.txt`, because that file is public.
+Visitors who find it can claim a coffee with the founder and a 1/1 tee.
+
+- Claims go to `api/secret.js` → Neon table `secret_finders` (name, email, emirate, Instagram, time).
+- Only the first `SECRET_COFFEES` finders can claim (Vercel environment variable; 10 if not set). Change it in
+  Vercel → Settings → Environment Variables, then redeploy.
+- To see claims: Vercel → Storage → fratum-waitlist → open in Neon → Tables → `secret_finders`.

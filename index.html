@@ -40,6 +40,10 @@ a{color:inherit}img{max-width:100%}
 :focus-visible{outline:2px solid var(--signal);outline-offset:2px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .note{font-size:13px;color:var(--muted)}
+/* the coin: the legend ring turns slowly, the F stays upright */
+.coin-ring{transform-box:fill-box;transform-origin:50% 50%;animation:coin-spin 32s linear infinite}
+@keyframes coin-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.coin-ring{animation:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
